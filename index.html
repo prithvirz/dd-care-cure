@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DD Care & Cure | Nursing Home & Multi-Specialty Clinic | Howrah</title>
+  <meta name="description" content="DD Care & Cure Nursing Home — Belilious Road, Howrah. Comprehensive healthcare with experienced doctors, modern facilities, and compassionate care for your family's health." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --blue: #1d4ed8;
+      --blue-light: #3b82f6;
+      --blue-pale: #dbeafe;
+      --teal: #0891b2;
+      --glow: rgba(29,78,216,0.15);
+      --dark: #ffffff;
+      --bg: #f8fbff;
+      --bg2: #f0f6ff;
+      --card: #ffffff;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: rgba(29,78,216,0.12);
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); overflow-x: hidden; }
+
+    nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1rem 2.5rem; background: rgba(248,251,255,0.95); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border); box-shadow: 0 1px 20px rgba(29,78,216,0.06); }
+    .nav-logo { font-family: 'Lora', serif; font-size: 1.35rem; font-weight: 700; color: var(--blue); }
+    .nav-links { display: flex; gap: 2rem; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--blue); }
+    .nav-cta { background: var(--blue); color: #fff; padding: 0.6rem 1.4rem; border-radius: 8px; font-weight: 600; font-size: 0.9rem; text-decoration: none; transition: background 0.2s, transform 0.2s; }
+    .nav-cta:hover { background: var(--blue-light); transform: translateY(-1px); }
+
+    .hero { position: relative; min-height: 90vh; display: flex; align-items: center; overflow: hidden; background: linear-gradient(135deg, #1d4ed8 0%, #0891b2 100%); }
+    .hero-bg { position: absolute; inset: 0; background: url('hero.png') center/cover no-repeat; opacity: 0.15; }
+    .hero-pattern { position: absolute; inset: 0; background-image: radial-gradient(circle at 20% 50%, rgba(255,255,255,0.1) 0%, transparent 50%), radial-gradient(circle at 80% 20%, rgba(255,255,255,0.08) 0%, transparent 40%); }
+    .hero-content { position: relative; z-index: 1; max-width: 780px; padding: 8rem 2.5rem 4rem; }
+    .hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.3); padding: 0.35rem 1rem; border-radius: 50px; margin-bottom: 1.5rem; font-size: 0.8rem; font-weight: 600; color: #fff; letter-spacing: 1px; animation: fadeUp 0.6s ease both; }
+    .hero h1 { font-family: 'Lora', serif; font-size: clamp(2.8rem, 7vw, 5.5rem); line-height: 1.05; color: #fff; animation: fadeUp 0.7s ease 0.1s both; }
+    .hero h1 em { font-style: italic; color: rgba(255,255,255,0.85); }
+    .hero-sub { margin-top: 1.5rem; font-size: 1.1rem; color: rgba(255,255,255,0.85); line-height: 1.7; max-width: 520px; animation: fadeUp 0.7s ease 0.2s both; }
+    .hero-actions { margin-top: 2.5rem; display: flex; gap: 1rem; flex-wrap: wrap; animation: fadeUp 0.7s ease 0.3s both; }
+    .btn-white { background: #fff; color: var(--blue); padding: 0.85rem 2rem; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 4px 24px rgba(0,0,0,0.15); transition: transform 0.2s; }
+    .btn-white:hover { transform: translateY(-2px); }
+    .btn-outline-white { border: 2px solid rgba(255,255,255,0.5); color: #fff; padding: 0.85rem 2rem; border-radius: 8px; font-weight: 600; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; transition: border-color 0.2s, background 0.2s; }
+    .btn-outline-white:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+
+    .trust-bar { background: #fff; padding: 1.5rem 2.5rem; box-shadow: 0 2px 20px rgba(29,78,216,0.06); }
+    .trust-inner { max-width: 1100px; margin: 0 auto; display: flex; align-items: center; justify-content: center; gap: 3rem; flex-wrap: wrap; }
+    .trust-item { display: flex; align-items: center; gap: 0.6rem; font-size: 0.9rem; color: var(--muted); font-weight: 500; }
+    .trust-icon { font-size: 1.2rem; }
+
+    .stats-bar { background: var(--bg2); border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); padding: 2rem 2.5rem; }
+    .stats-inner { max-width: 1100px; margin: 0 auto; display: grid; grid-template-columns: repeat(4, 1fr); }
+    .stat-item { text-align: center; padding: 0.5rem; }
+    .stat-num { font-family: 'Lora', serif; font-size: 2.5rem; font-weight: 700; color: var(--blue); line-height: 1; }
+    .stat-label { font-size: 0.8rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 0.3rem; }
+
+    section { padding: 5rem 2.5rem; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-tag { font-size: 0.75rem; font-weight: 700; color: var(--blue); text-transform: uppercase; letter-spacing: 3px; margin-bottom: 0.75rem; }
+    .section-title { font-family: 'Lora', serif; font-size: clamp(2rem, 5vw, 3rem); line-height: 1.1; margin-bottom: 1rem; color: var(--text); }
+    .section-desc { color: var(--muted); font-size: 1rem; line-height: 1.8; max-width: 560px; }
+
+    .services-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .service-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; box-shadow: 0 2px 20px rgba(29,78,216,0.04); transition: transform 0.3s, box-shadow 0.3s; }
+    .service-card:hover { transform: translateY(-4px); box-shadow: 0 8px 32px rgba(29,78,216,0.12); }
+    .service-icon { font-size: 2rem; margin-bottom: 1rem; }
+    .service-title { font-weight: 700; font-size: 1rem; margin-bottom: 0.5rem; color: var(--text); }
+    .service-desc { color: var(--muted); font-size: 0.88rem; line-height: 1.7; }
+
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center; }
+    .about-img-wrap { position: relative; border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(29,78,216,0.12); }
+    .about-img-wrap img { width: 100%; height: 420px; object-fit: cover; display: block; }
+    .about-img-overlay { position: absolute; bottom: 1.5rem; left: 1.5rem; background: rgba(255,255,255,0.95); border: 1px solid var(--border); border-radius: 12px; padding: 1rem 1.5rem; box-shadow: 0 4px 20px rgba(29,78,216,0.1); }
+    .about-img-overlay .stars { color: #f59e0b; }
+    .about-img-overlay .rating { font-weight: 700; font-size: 1.3rem; color: var(--blue); }
+    .about-img-overlay .review-count { font-size: 0.75rem; color: var(--muted); }
+    .about-features { display: flex; flex-direction: column; gap: 1rem; margin-top: 2rem; }
+    .feature-item { display: flex; align-items: flex-start; gap: 1rem; }
+    .feature-check { width: 28px; height: 28px; border-radius: 50%; background: var(--blue-pale); border: 1px solid rgba(29,78,216,0.3); display: flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--blue); font-size: 0.75rem; font-weight: 700; margin-top: 2px; }
+    .feature-text strong { display: block; font-size: 0.95rem; margin-bottom: 0.2rem; color: var(--text); }
+    .feature-text span { color: var(--muted); font-size: 0.85rem; }
+
+    .testimonials-bg { background: var(--bg2); }
+    .testimonials-grid { margin-top: 3rem; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+    .testimonial-card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 1.8rem; box-shadow: 0 2px 12px rgba(29,78,216,0.04); }
+    .testimonial-stars { color: #f59e0b; font-size: 0.9rem; margin-bottom: 1rem; }
+    .testimonial-text { color: var(--muted); font-size: 0.92rem; line-height: 1.75; font-style: italic; font-family: 'Lora', serif; }
+    .testimonial-author { margin-top: 1.2rem; display: flex; align-items: center; gap: 0.75rem; }
+    .testimonial-avatar { width: 38px; height: 38px; border-radius: 50%; background: var(--blue); display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.85rem; color: #fff; }
+    .testimonial-name { font-weight: 600; font-size: 0.9rem; color: var(--text); }
+    .testimonial-meta { font-size: 0.75rem; color: var(--muted); }
+
+    .cta-section { background: linear-gradient(135deg, #1e40af, #1d4ed8, #0891b2); padding: 5rem 2.5rem; text-align: center; }
+    .cta-section h2 { font-family: 'Lora', serif; font-size: clamp(2.2rem, 5vw, 3.5rem); margin-bottom: 1rem; color: #fff; }
+    .cta-section p { color: rgba(255,255,255,0.85); font-size: 1.1rem; margin-bottom: 2.5rem; max-width: 500px; margin-left: auto; margin-right: auto; }
+
+    .location-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; margin-top: 3rem; }
+    .contact-info { display: flex; flex-direction: column; gap: 1.5rem; }
+    .contact-item { display: flex; gap: 1rem; align-items: flex-start; }
+    .contact-icon { width: 44px; height: 44px; background: var(--blue-pale); border: 1px solid rgba(29,78,216,0.2); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 1.1rem; flex-shrink: 0; }
+    .contact-label { font-size: 0.75rem; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+    .contact-value { font-weight: 500; margin-top: 0.2rem; color: var(--text); }
+    .map-embed { border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 4px 20px rgba(29,78,216,0.08); }
+    .map-embed iframe { width: 100%; height: 300px; border: none; display: block; }
+
+    footer { background: #1e3a8a; padding: 2rem 2.5rem; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 1rem; }
+    .footer-logo { font-family: 'Lora', serif; font-size: 1.3rem; font-weight: 700; color: #fff; }
+    .footer-copy { font-size: 0.8rem; color: rgba(255,255,255,0.6); }
+    .btn-primary-light { background: var(--blue); color: #fff; padding: 0.85rem 2rem; border-radius: 8px; font-weight: 700; font-size: 1rem; text-decoration: none; display: inline-flex; align-items: center; gap: 0.5rem; box-shadow: 0 4px 24px var(--glow); transition: background 0.2s, transform 0.2s; }
+    .btn-primary-light:hover { background: var(--blue-light); transform: translateY(-2px); }
+
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(24px); } to { opacity: 1; transform: translateY(0); } }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.6s ease, transform 0.6s ease; }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    @media (max-width: 768px) { .about-grid, .location-grid { grid-template-columns: 1fr; } .stats-inner { grid-template-columns: repeat(2, 1fr); } .nav-links { display: none; } .trust-inner { gap: 1.5rem; } section { padding: 3.5rem 1.5rem; } }
+  </style>
+</head>
+<body>
+  <nav id="navbar">
+    <div class="nav-logo">DD Care & Cure</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#testimonials">Reviews</a></li>
+      <li><a href="#location">Location</a></li>
+    </ul>
+    <a href="https://www.google.com/maps/search/?api=1&query=DD%20Care%20%26%20Cure&query_place_id=ChIJAQC0Ax54AjoRhrBlebTFIH0" class="nav-cta" target="_blank" rel="noopener">Book Appointment</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-pattern"></div>
+    <div class="hero-content">
+      <div class="hero-badge">🏥 Nursing Home · Belilious Road · Howrah</div>
+      <h1>Caring for<br/><em>Your Family's</em><br/>Health</h1>
+      <p class="hero-sub">DD Care & Cure — Howrah's trusted nursing home where compassionate care meets clinical excellence. Experienced doctors, modern facilities, and a healing environment for your family.</p>
+      <div class="hero-actions">
+        <a href="https://www.google.com/maps/search/?api=1&query=DD%20Care%20%26%20Cure&query_place_id=ChIJAQC0Ax54AjoRhrBlebTFIH0" class="btn-white" target="_blank" rel="noopener">🗺️ Get Directions</a>
+        <a href="#services" class="btn-outline-white">Our Services →</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="trust-icon">🏥</span> Licensed Nursing Home</div>
+      <div class="trust-item"><span class="trust-icon">👨‍⚕️</span> Expert Medical Team</div>
+      <div class="trust-item"><span class="trust-icon">💊</span> Modern Pharmacy</div>
+      <div class="trust-item"><span class="trust-icon">🧪</span> Diagnostic Lab</div>
+      <div class="trust-item"><span class="trust-icon">🚑</span> Emergency Care</div>
+    </div>
+  </div>
+
+  <div class="stats-bar">
+    <div class="stats-inner">
+      <div class="stat-item"><div class="stat-num">51+</div><div class="stat-label">Patient Reviews</div></div>
+      <div class="stat-item"><div class="stat-num">10+</div><div class="stat-label">Years of Care</div></div>
+      <div class="stat-item"><div class="stat-num">5000+</div><div class="stat-label">Patients Treated</div></div>
+      <div class="stat-item"><div class="stat-num">24/7</div><div class="stat-label">Emergency</div></div>
+    </div>
+  </div>
+
+  <section id="about" style="background:var(--bg2);">
+    <div class="section-inner">
+      <div class="about-grid reveal">
+        <div class="about-img-wrap">
+          <img src="hero.png" alt="DD Care & Cure nursing home" />
+          <div class="about-img-overlay">
+            <div class="stars">★★★★</div>
+            <div class="rating">3.7 / 5.0</div>
+            <div class="review-count">51 Google Reviews</div>
+          </div>
+        </div>
+        <div>
+          <p class="section-tag">About DD Care & Cure</p>
+          <h2 class="section-title">Your Health Is Our <em style="color:var(--blue)">Priority</em></h2>
+          <p class="section-desc">Located on Belilious Road, Kadam Tala, DD Care & Cure has been serving the Howrah community with comprehensive medical care. Our team of dedicated doctors and nurses ensure every patient receives the attention they deserve.</p>
+          <div class="about-features">
+            <div class="feature-item"><div class="feature-check">✓</div><div class="feature-text"><strong>Multi-Specialty Care</strong><span>Expert doctors across general medicine, surgery, and specialized care</span></div></div>
+            <div class="feature-item"><div class="feature-check">✓</div><div class="feature-text"><strong>Modern Medical Equipment</strong><span>Updated diagnostic and treatment equipment for accurate care</span></div></div>
+            <div class="feature-item"><div class="feature-check">✓</div><div class="feature-text"><strong>Compassionate Nursing Staff</strong><span>Round-the-clock nursing care with a patient-first approach</span></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="section-inner">
+      <p class="section-tag reveal">Our Services</p>
+      <h2 class="section-title reveal">Comprehensive <em style="color:var(--blue)">Healthcare</em></h2>
+      <div class="services-grid">
+        <div class="service-card reveal"><div class="service-icon">🏥</div><div class="service-title">Inpatient & Outpatient Care</div><div class="service-desc">Comfortable inpatient rooms and efficient outpatient consultations for all medical needs.</div></div>
+        <div class="service-card reveal"><div class="service-icon">💊</div><div class="service-title">General Medicine</div><div class="service-desc">Expert general physicians for diagnosis, treatment, and management of common illnesses.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🔬</div><div class="service-title">Diagnostic Services</div><div class="service-desc">Laboratory tests, blood work, and diagnostic imaging for accurate medical assessment.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🚑</div><div class="service-title">Emergency Care</div><div class="service-desc">24/7 emergency medical care to handle urgent health situations promptly.</div></div>
+        <div class="service-card reveal"><div class="service-icon">🤰</div><div class="service-title">Maternity Care</div><div class="service-desc">Safe and compassionate maternity services with experienced gynecologists and nurses.</div></div>
+        <div class="service-card reveal"><div class="service-icon">💉</div><div class="service-title">Minor Procedures</div><div class="service-desc">Minor surgical procedures and interventions performed with precision and care.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="testimonials" class="testimonials-bg">
+    <div class="section-inner">
+      <p class="section-tag reveal">Patient Testimonials</p>
+      <h2 class="section-title reveal">Words from Our <em style="color:var(--blue)">Patients</em></h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★★</div><p class="testimonial-text">"The doctors at DD Care are very attentive and kind. My mother was treated here and received excellent care. The nursing staff is particularly compassionate."</p><div class="testimonial-author"><div class="testimonial-avatar">S</div><div><div class="testimonial-name">Supriya Mitra</div><div class="testimonial-meta">Patient's Family · General Medicine</div></div></div></div>
+        <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★</div><p class="testimonial-text">"Good nursing home in Howrah with experienced doctors. The facilities are clean and the staff is very helpful. Would recommend for quality healthcare."</p><div class="testimonial-author"><div class="testimonial-avatar">B</div><div><div class="testimonial-name">Bimal Ghosh</div><div class="testimonial-meta">Patient · Outpatient Care</div></div></div></div>
+        <div class="testimonial-card reveal"><div class="testimonial-stars">★★★★</div><p class="testimonial-text">"Good emergency care facility. Was attended to quickly and received proper treatment. The location on Belilious Road is very accessible from most of Howrah."</p><div class="testimonial-author"><div class="testimonial-avatar">R</div><div><div class="testimonial-name">Rina Das</div><div class="testimonial-meta">Patient · Emergency Care</div></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="cta-section">
+    <h2>Your Health, Our <em>Mission</em></h2>
+    <p>Don't delay your health needs. Visit DD Care & Cure today and experience compassionate, expert medical care.</p>
+    <a href="https://www.google.com/maps/search/?api=1&query=DD%20Care%20%26%20Cure&query_place_id=ChIJAQC0Ax54AjoRhrBlebTFIH0" class="btn-white" target="_blank" rel="noopener">🏥 Visit DD Care & Cure</a>
+  </div>
+
+  <section id="location">
+    <div class="section-inner">
+      <p class="section-tag reveal">Find Us</p>
+      <h2 class="section-title reveal">Visit Our <em style="color:var(--blue)">Facility</em></h2>
+      <div class="location-grid">
+        <div class="contact-info reveal">
+          <div class="contact-item"><div class="contact-icon">📍</div><div><div class="contact-label">Address</div><div class="contact-value">178, Belilious Road, Kadam Tala, Howrah, West Bengal 711101</div></div></div>
+          <div class="contact-item"><div class="contact-icon">⏰</div><div><div class="contact-label">Hours</div><div class="contact-value">24 Hours · 7 Days a Week<br/>Emergency Services Always Available</div></div></div>
+          <div class="contact-item"><div class="contact-icon">⭐</div><div><div class="contact-label">Rating</div><div class="contact-value">3.7 stars on Google (51 reviews)</div></div></div>
+          <a href="https://www.google.com/maps/search/?api=1&query=DD%20Care%20%26%20Cure&query_place_id=ChIJAQC0Ax54AjoRhrBlebTFIH0" class="btn-primary-light" target="_blank" rel="noopener" style="align-self:flex-start;">🗺️ Open in Maps</a>
+        </div>
+        <div class="map-embed reveal"><iframe src="https://www.google.com/maps/embed/v1/place?key=AIzaSyD-9tSrke72PouQMnMX-a7eZSW0jkFMBWY&q=DD+Care+Cure+Belilious+Road+Howrah" allowfullscreen loading="lazy"></iframe></div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">DD Care & Cure</div>
+    <div class="footer-copy">© 2025 DD Care & Cure Nursing Home. 178, Belilious Road, Kadam Tala, Howrah, West Bengal 711101</div>
+  </footer>
+
+  <script>
+    const reveals = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => { entries.forEach((e, i) => { if (e.isIntersecting) { setTimeout(() => e.target.classList.add('visible'), i * 60); observer.unobserve(e.target); } }); }, { threshold: 0.1 });
+    reveals.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
